@@ -1,8 +1,8 @@
 class Autopilot < Formula
   desc "Terminal coding agent for any model provider, with your own key"
   homepage "https://github.com/directionally-local/autopilot"
-  url "https://registry.npmjs.org/autopilot-ai/-/autopilot-ai-3.40.1.tgz"
-  sha256 "f81ab4eea47d2070dedbdb30c85575ccb296b783b06cbe1e17726a27f5210cc6"
+  url "https://registry.npmjs.org/autopilot-ai/-/autopilot-ai-3.40.2.tgz"
+  sha256 "4bac40a014de950d1400eb5edbd0755ece0fb9b86b8b98c00808b41f02574fc0"
   license "MIT"
 
   depends_on "node@22"
