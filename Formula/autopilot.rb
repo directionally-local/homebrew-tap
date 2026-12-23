@@ -10,7 +10,7 @@ class Autopilot < Formula
   def install
     node_bin = formula_opt_bin("node@22")
     system node_bin/"npm", "install", "--global", "--prefix", libexec,
-           "--omit=dev", "--no-audit", "--no-fund", cached_download
+           "--omit=dev", "--no-audit", "--no-fund", "--ignore-scripts", cached_download
 
     (bin/"autopilot").write_env_script libexec/"bin/autopilot", PATH: node_bin
   end
